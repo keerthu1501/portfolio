@@ -282,7 +282,7 @@ export default function About() {
               { label: "Experience", value: "2+ Years", icon: "💼", color: "#22d3ee" },
               { label: "Projects", value: "10+", icon: "🚀", color: "#a855f7" },
               { label: "Technologies", value: "15+", icon: "⚡", color: "#10b981" },
-              { label: "Certifications", value: "2", icon: "🎓", color: "#f59e0b" }
+              { label: "Certifications", value: "1", icon: "🎓", color: "#f59e0b" }
             ].map((stat, index) => (
               <motion.div
                 key={index}
