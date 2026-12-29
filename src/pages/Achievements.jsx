@@ -123,7 +123,7 @@ export default function Achievements() {
           Certifications, awards, and publications - view only.
         </p>
       </motion.div>
-
+ 
       <div className="gallery-grid">
         {achievements.map((item, index) => (
           <motion.button
