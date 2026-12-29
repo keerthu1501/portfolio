@@ -24,12 +24,6 @@ const skill = [
     tools: "Flexbox, Grid, Animations, Transitions"
   },
   {
-    name: "Figma",
-    exp: "1.5+ years",
-    desc: "Designed UI/UX layouts, wireframes, prototypes, and responsive design systems for multiple client projects at VSM Global Technology.",
-    tools: "Auto Layout, Components, Prototyping"
-  },
-  {
     name: "API",
     exp: "1.5+ years",
     desc: "Integrated login, booking, dashboard, authentication, and user data APIs across multiple real client projects.",
@@ -51,7 +45,7 @@ const skill = [
     name: "UI/UX",
     exp: "1.5+ years",
     desc: "Designed modern, minimal, and user-friendly experiences for apps like resort booking platforms and astrology dashboards.",
-    tools: "Figma, Color Theory, Spacing Systems"
+    tools: "Color Theory, Spacing Systems"
   }
 ];
 

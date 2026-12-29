@@ -9,7 +9,7 @@ import "../common/css/home.css";
 
 const STATS = [
   {
-    number: "1+",
+    number: "2+",
     label: "Years Experience",
     icon: "⚡",
     gradient: "linear-gradient(135deg, #22d3ee, #0ea5e9)",
@@ -162,8 +162,8 @@ export default function Home() {
             <div className="description">
               <p>
                 Hi! I'm <span className="highlight-cyan">Keerthana</span>, a
-                passionate Software developer  with over{" "}
-                <span className="highlight-purple">1 year</span> of experience
+                passionate Software developer with over{" "}
+                <span className="highlight-purple">2 years</span> of experience
                 building modern web applications. I specialize in React Native | React.js and
                 love creating beautiful, intuitive user interfaces that provide
                 excellent user experiences.

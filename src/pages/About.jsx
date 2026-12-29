@@ -229,7 +229,7 @@ export default function About() {
             lineHeight: 1.8,
             marginBottom: "1.5rem"
           }}>
-            React Developer, and technology enthusiast with over <strong style={{ color: "#22d3ee" }}>1 year of professional experience</strong> building interactive web and mobile applications. Passionate about responsive design, performance optimization, and crafting user-centric experiences.
+            React Developer, and technology enthusiast with over <strong style={{ color: "#22d3ee" }}>2 years of professional experience</strong> building interactive web and mobile applications. Passionate about responsive design, performance optimization, and crafting user-centric experiences.
           </p>
           
           <p style={{
@@ -238,7 +238,7 @@ export default function About() {
             lineHeight: 1.8,
             marginBottom: "1.5rem"
           }}>
-            Skilled in <strong style={{ color: "#a855f7" }}>React.js, React Native, JavaScript, Figma</strong>, and API integrations. Previously contributed to successful projects for startups and agencies in Chennai and beyond. <strong style={{ color: "#10b981" }}>AWS Cloud Practitioner & Coursera certified</strong>.
+            Skilled in <strong style={{ color: "#a855f7" }}>React.js, React Native, JavaScript</strong>, and API integrations. Previously contributed to successful projects for startups and agencies in Chennai and beyond. <strong style={{ color: "#10b981" }}>AWS Cloud Practitioner certified</strong>.
           </p>
           
           <p style={{
@@ -279,7 +279,7 @@ export default function About() {
             gap: "1.5rem"
           }}>
             {[
-              { label: "Experience", value: "1+ Years", icon: "💼", color: "#22d3ee" },
+              { label: "Experience", value: "2+ Years", icon: "💼", color: "#22d3ee" },
               { label: "Projects", value: "10+", icon: "🚀", color: "#a855f7" },
               { label: "Technologies", value: "15+", icon: "⚡", color: "#10b981" },
               { label: "Certifications", value: "2", icon: "🎓", color: "#f59e0b" }

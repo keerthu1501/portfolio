@@ -1,6 +1,53 @@
 // Experience data — latest first
 const experience = [
   {
+    id: 5,
+    company: "Ninos IT Solutions",
+    role: "React Native & React.js Developer",
+    type: "Full-Time",
+    startDate: "2026-03-01",
+    endDate: "2026-12-31",
+    location: "Chennai, India",
+    description:
+      "Developed and maintained cross-platform mobile applications using React Native CLI and supporting React.js admin panels across multiple business domains, leveraging AI-assisted development workflows.",
+    responsibilities: [
+      "Develop and maintain cross-platform mobile application features using React Native CLI",
+      "Build reusable components and API-integrated screens, including forms, listings, and role-based workflows",
+      "Integrate REST APIs and manage application state, loading states, and error handling",
+      "Contribute to mobile applications and supporting React.js admin panels across multiple business domains",
+      "Work on notification, location-based, and user-management features in mobile applications",
+      "Leverage AI-assisted development tools, including Claude Code, Cursor, and OpenAI Codex, in real-world development workflows to support coding, feature implementation, and development productivity"
+    ],
+    technologies: [
+      "React Native CLI",
+      "React.js",
+      "JavaScript (ES6+)",
+      "Redux Toolkit",
+      "React Navigation",
+      "REST APIs",
+      "Axios",
+      "Firebase Cloud Messaging (FCM)",
+      "WebSockets",
+      "Geolocation",
+      "Google Maps API",
+      "AsyncStorage",
+      "MMKV Storage",
+      "Git",
+      "Claude Code",
+      "Cursor",
+      "OpenAI Codex"
+    ],
+    achievements: [
+      "Contributed to live apps on Play Store & App Store including KNF Weather App, VOW Hotel Booking App, and SPL Marketplace",
+      "Developed key features for ABS Courier (internal logistics) and Kadugudabba (food commerce) apps and admin panels",
+      "Streamlined development workflows and productivity using AI-assisted coding tools"
+    ],
+    logo: "📱",
+    color: "#22d3ee",
+    track: "professional"
+  },
+
+  {
     id: 4,
     company: "VSM Global Technologies",
     role: "React Developer / IT Specialist",
@@ -16,7 +63,7 @@ const experience = [
       "Created React.js apps, CRMs, dashboards, internal tools",
       "Developed admin panels for mobile/web apps",
       "Customized Shopify & WordPress CMS websites",
-      "Designed complete UI/UX systems in Figma",
+      "Designed complete UI/UX systems",
       "Built optimized, responsive, high-performance interfaces",
       "Collaborated with backend & design teams",
       "Maintained code structure using Git & component patterns"
@@ -32,7 +79,6 @@ const experience = [
       "CSS",
       "Bootstrap",
       "Tailwind CSS",
-      "Figma",
       "Shopify",
       "WordPress",
       "Git",
@@ -40,7 +86,7 @@ const experience = [
     ],
     achievements: [
       "Developed multiple CRMs, dashboards & custom software",
-      "Delivered complete UI/UX prototype systems in Figma",
+      "Delivered complete UI/UX prototype systems",
       "Built CMS-based e-commerce & business websites",
       "Received 'Best Employee' award for first work anniversary",
       "Contributed to internal product development and optimization"

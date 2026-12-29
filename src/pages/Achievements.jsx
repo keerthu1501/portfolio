@@ -2,7 +2,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { useEffect, useState } from "react";
 import achievements from "../data/achievements";
 
-const WATERMARK = "Keerthana N • View Only • Portfolio";
+const WATERMARK = "© Keerthana N • View Only • Download Restricted";
 
 function WatermarkLayer() {
   return (
@@ -118,10 +118,9 @@ export default function Achievements() {
         animate={{ opacity: 1, y: 0 }}
         className="achievements-header"
       >
-        <span className="achievements-kicker">Credentials</span>
         <h1 className="neon-text achievements-title">Achievements</h1>
         <p className="achievements-subtitle">
-          Certifications, awards, and publications — view only. Saving and downloading are disabled.
+          Certifications, awards, and publications - view only.
         </p>
       </motion.div>
 
@@ -136,7 +135,13 @@ export default function Achievements() {
             transition={{ delay: index * 0.08 }}
             whileHover={{ y: -8, scale: 1.015 }}
             whileTap={{ scale: 0.98 }}
-            onClick={() => setActiveIndex(index)}
+            onClick={() => {
+              if (item.link) {
+                window.open(item.link, "_blank", "noopener,noreferrer");
+              } else {
+                setActiveIndex(index);
+              }
+            }}
           >
             <div className="gallery-visual">
               <CertificateVisual item={item} />
@@ -149,6 +154,7 @@ export default function Achievements() {
               </span>
               <h2>{item.title}</h2>
               <p>{item.issuer} · {item.date}</p>
+              <p className="gallery-copyright">© Keerthana N · Download restricted</p>
             </div>
           </motion.button>
         ))}
@@ -244,7 +250,7 @@ export default function Achievements() {
 
         .achievements-header {
           text-align: center;
-          margin-bottom: 2.5rem;
+          margin-bottom: 1.5rem;
         }
 
         .achievements-kicker {
@@ -256,70 +262,82 @@ export default function Achievements() {
         }
 
         .achievements-title {
-          font-size: clamp(2rem, 6vw, 4rem);
-          margin: 0.75rem 0;
+          margin: 0.5rem 0;
         }
 
         .achievements-subtitle {
           color: #d1d5db;
           max-width: 640px;
           margin: 0 auto;
-          font-size: clamp(0.95rem, 2vw, 1.1rem);
+          font-size: clamp(0.9rem, 1.8vw, 1rem);
         }
 
         .gallery-grid {
           display: grid;
-          grid-template-columns: repeat(3, minmax(0, 1fr));
-          gap: 1.5rem;
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+          gap: 1rem;
+          justify-items: start;
+          align-items: start;
         }
 
         .gallery-card {
           display: flex;
           flex-direction: column;
           text-align: left;
+          width: 100%;
+          height: fit-content;
           padding: 0;
           overflow: hidden;
-          border-radius: 1.25rem;
-          cursor: zoom-in;
+          border-radius: 1rem;
+          cursor: pointer;
           color: inherit;
           border: 1px solid rgba(255, 255, 255, 0.1);
         }
 
         .gallery-card.featured {
-          grid-column: span 2;
+          grid-column: span 1;
         }
 
         .gallery-visual {
           position: relative;
-          height: 260px;
+          height: 170px;
           overflow: hidden;
           background: #0b1224;
         }
 
         .featured .gallery-visual {
-          height: 320px;
+          height: 170px;
         }
 
         .gallery-meta {
-          padding: 1.15rem 1.25rem 1.35rem;
+          padding: 0.85rem 0.95rem 1rem;
         }
 
         .gallery-type {
-          font-size: 0.75rem;
+          font-size: 0.68rem;
           font-weight: 700;
-          letter-spacing: 0.6px;
+          letter-spacing: 0.5px;
           text-transform: uppercase;
         }
 
         .gallery-meta h2 {
           color: #f3f4f6;
-          font-size: 1.15rem;
-          margin: 0.4rem 0 0.25rem;
+          font-size: 0.95rem;
+          margin: 0.3rem 0 0.2rem;
+          line-height: 1.3;
         }
 
         .gallery-meta p {
           color: #9ca3af;
-          font-size: 0.875rem;
+          font-size: 0.78rem;
+        }
+
+        .gallery-copyright {
+          color: #6b7280;
+          font-size: 0.68rem;
+          margin-top: 0.45rem;
+          padding-top: 0.4rem;
+          border-top: 1px solid rgba(255, 255, 255, 0.08);
         }
 
         .cert-photo,
@@ -330,9 +348,10 @@ export default function Achievements() {
         }
 
         .cert-photo {
-          background-size: cover;
+          background-size: contain;
+          background-repeat: no-repeat;
           background-position: center;
-          transform: scale(1.02);
+          background-color: #0b1224;
         }
 
         .cert-frame {
