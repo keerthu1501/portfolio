@@ -333,16 +333,6 @@ export default function About() {
           border: "1px solid rgba(255, 255, 255, 0.1)"
         }}
       >
-        <h2 style={{
-          color: "#22d3ee",
-          fontSize: "1.75rem",
-          marginBottom: "2rem",
-          display: "flex",
-          alignItems: "center",
-          gap: "0.5rem"
-        }}>
-          <span>💪</span> Skills & Expertise
-        </h2>
 
         <div style={{
           display: "grid",

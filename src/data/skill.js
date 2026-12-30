@@ -1,5 +1,11 @@
 const skill = [
   {
+    name: "React Native",
+    exp: "2+ years",
+    desc: "Built cross-platform Android and iOS mobile apps with smooth navigation, REST API integration, reusable UI components, and responsive screens.",
+    tools: "React Navigation, Expo, Axios, AsyncStorage, Flexbox"
+  },
+  {
     name: "React",
     exp: "1.5+ years",
     desc: "Developed complete frontend systems including resort booking websites, astrology admin panel, employee management software, and dashboard UI. Strong in state management and component architecture.",

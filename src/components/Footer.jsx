@@ -10,7 +10,7 @@ export default function Footer() {
         color: "#9ca3af",
         fontSize: "0.875rem"
       }}>
-        © {new Date().getFullYear()} Keerthana N — All rights reserved.
+        © {new Date().getFullYear()} Keerthana N - All rights reserved.
       </p>
       
       <div style={{ 

@@ -2,7 +2,7 @@ import { motion, useMotionValue, useTransform } from "framer-motion";
 import { useNavigate } from "react-router-dom";
 import { useEffect, useState } from "react";
 import Hero from "../components/Hero";
-import SkillWheel from "../components/SkillWheel";
+import ArcListSkills from "../components/ArcListSkills";
 import myImage from "../common/assets/my-photo.jpeg";
 import projects from "../data/projects";
 import "../common/css/home.css";
@@ -153,12 +153,7 @@ export default function Home() {
               <span className="badge-text">ABOUT ME</span>
             </div>
 
-            <h2 className="main-heading">
-              <span className="gradient-text">Building Digital</span>
-              <br />
-              <span className="gradient-text-alt">Experiences</span>
-            </h2>
-
+          
             <div className="description">
               <p>
                 Hi! I'm <span className="highlight-cyan">Keerthana</span>, a
@@ -200,7 +195,7 @@ export default function Home() {
         </div>
       </section>
 
-      <SkillWheel />
+      <ArcListSkills />
 
       <section className="home-section">
         <motion.div {...fadeUp} className="section-header">
@@ -208,12 +203,6 @@ export default function Home() {
             <span className="badge-icon">💼</span>
             <span className="badge-text">PORTFOLIO</span>
           </div>
-          <h2 className="section-title">
-            <span className="gradient-text">Featured Projects</span>
-          </h2>
-          <p className="section-description">
-            Check out some of my recent work and creative projects
-          </p>
         </motion.div>
 
         <div className="projects-grid">
